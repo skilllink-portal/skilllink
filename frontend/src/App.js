@@ -7,9 +7,9 @@ import PrivateRoute from './components/PrivateRoute';
 import { AuthProvider, useAuth } from './context/AuthContext';
 import Navbar from './components/Navbar';
 import Footer from './components/Footer';
-import AdminFooter from './components/AdminFooter';
-import AdminPrivacyPolicy from "./pages/AdminPrivacyPolicy";
+import JOGuideLines from "./pages/JOGuideLines";
 import PrivacyPolicy from "./pages/PrivacyPolicy";
+import TermsAndConditions from "./pages/TermsAndConditions";
 import { Navigate } from 'react-router-dom';
 import AdminCreateUser from './pages/AdminCreateUser';
 import JobDetails from './pages/JobDetails'
@@ -141,20 +141,19 @@ function AppRoutes() {
             }
           />
           <Route path="/privacy-policy" element={<PrivacyPolicy />} />
+          <Route path="/terms-and-conditions" element={<TermsAndConditions />} />
           <Route
-            path="/admin/privacy-policy"
+            path="/admin/jo-guidelines"
             element={
               <PrivateRoute allowedRoles={['admin']}>
-                <AdminPrivacyPolicy />
+                <JOGuideLines />
               </PrivateRoute>
             }
           />
         </Routes>
       </div>
 
-      {/* ✅ Footer shows only for seekers */}
-      {!hideNavbar && user?.role === 'seeker' && <Footer />}
-      {!hideNavbar && user?.role === 'admin' && <AdminFooter />}
+      <Footer />
     </div>
   );
 }

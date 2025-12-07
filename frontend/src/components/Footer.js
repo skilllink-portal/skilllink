@@ -15,6 +15,9 @@ export default function Footer() {
         © {new Date().getFullYear()} SkillLink |{' '}
         <a href="/privacy-policy" style={{ color: '#007bff', textDecoration: 'none' }}>
           Privacy Policy
+        </a> and{' '}
+        <a href="/terms-and-conditions" style={{ color: '#007bff', textDecoration: 'none' }}>
+          Terms and Condition
         </a>
       </p>
     </footer>

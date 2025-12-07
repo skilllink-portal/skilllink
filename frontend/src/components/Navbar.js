@@ -504,13 +504,16 @@ const Navbar = () => {
                     <Link to="/profile" style={dropdownItemStyle}>
                       My Profile
                     </Link>
+                    <Link to="/account-settings" style={dropdownItemStyle}>
+                      Account Settings
+                    </Link>
                     {user.role === "seeker" && (
                       <Link to="/job-applications" style={dropdownItemStyle}>
                         Job Applications
                       </Link>
                     )}
-                    <Link to="/account-settings" style={dropdownItemStyle}>
-                      Account Settings
+                    <Link to="/admin/jo-guidelines" style={dropdownItemStyle}>
+                      Job Order Guidelines
                     </Link>
                     <button style={logoutItemStyle} onClick={handleLogout}>
                       Logout
