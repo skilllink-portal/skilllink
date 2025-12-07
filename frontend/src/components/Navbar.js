@@ -512,9 +512,11 @@ const Navbar = () => {
                         Job Applications
                       </Link>
                     )}
-                    <Link to="/admin/jo-guidelines" style={dropdownItemStyle}>
-                      Job Order Guidelines
-                    </Link>
+                    {user.role === "admin" && (
+                      <Link to="/admin/jo-guidelines" style={dropdownItemStyle}>
+                        Job Order Guidelines
+                      </Link>
+                    )}
                     <button style={logoutItemStyle} onClick={handleLogout}>
                       Logout
                     </button>
